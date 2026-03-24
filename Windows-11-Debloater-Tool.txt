@@ -1,0 +1,5 @@
+Windows 11 Debloater Tool | Debloat GUI (Updated Feb 22, 2024! V2.0.6)
+
+software GRATUITO (Versão 2.0.6) que possui um recurso de desinfestação fácil e rápida, um recurso de desinfestação avançada para uma desinfestação básica ou um recurso de ajuste fino para selecionar o que você deseja entre as diversas opções. Escolha uma predefinição em "Predefinições de Desinfestação" para criar o script PowerShell perfeito para desinfestar o Microsoft Windows 11! Crie sua própria predefinição com botões de opção e compartilhe! Você pode executar o script diretamente do programa.
+
+Link:https://freetimetech.com/windows-11-debloater-tool-debloat-gui/
